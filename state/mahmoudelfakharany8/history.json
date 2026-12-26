@@ -1565,6 +1565,21 @@
         "permalink": "https://www.facebook.com/106304495376583_1202190462564349"
       },
       "recorded_at": "2026-12-25T17:38:55+00:00"
+    },
+    {
+      "date": "2026-12-26",
+      "library_id": "0045",
+      "ref": "36:81",
+      "theme": "creation",
+      "image": "docs/library/mahmoudelfakharany8/0045-36_81.jpg",
+      "url": "https://raw.githubusercontent.com/abohmeed/instagram-baba/main/docs/library/mahmoudelfakharany8/0045-36_81.jpg",
+      "status": "posted",
+      "media_id": "18188561434427113",
+      "permalink": "https://www.instagram.com/p/Dhawly5j_X2/",
+      "facebook": {
+        "error": "Posting to the Facebook Page failed: Missing or invalid image file (type=OAuthException, code=324, subcode=2069019)"
+      },
+      "recorded_at": "2026-12-26T16:15:48+00:00"
     }
   ]
 }
