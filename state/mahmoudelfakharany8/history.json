@@ -1580,6 +1580,24 @@
         "error": "Posting to the Facebook Page failed: Missing or invalid image file (type=OAuthException, code=324, subcode=2069019)"
       },
       "recorded_at": "2026-12-26T16:15:48+00:00"
+    },
+    {
+      "date": "2026-12-27",
+      "library_id": "0037",
+      "ref": "36:36",
+      "theme": "creation",
+      "image": "docs/library/mahmoudelfakharany8/0037-36_36.jpg",
+      "url": "https://raw.githubusercontent.com/abohmeed/instagram-baba/main/docs/library/mahmoudelfakharany8/0037-36_36.jpg",
+      "status": "posted",
+      "media_id": "18109572125642501",
+      "permalink": "https://www.instagram.com/p/DhdJBciDbZi/",
+      "facebook": {
+        "page_id": "106304495376583",
+        "photo_id": "1204226549027407",
+        "post_id": "106304495376583_1204226575694071",
+        "permalink": "https://www.facebook.com/106304495376583_1204226575694071"
+      },
+      "recorded_at": "2026-12-27T14:27:46+00:00"
     }
   ]
 }
